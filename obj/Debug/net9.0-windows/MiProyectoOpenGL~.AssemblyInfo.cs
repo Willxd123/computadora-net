@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MiProyectoOpenGL~")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dda3117d3dddfc6f4abe8fc90fa2d709d42cfd03")]
 [assembly: System.Reflection.AssemblyProductAttribute("MiProyectoOpenGL~")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MiProyectoOpenGL~")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
